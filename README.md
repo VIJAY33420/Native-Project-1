@@ -8,17 +8,17 @@ An editorial, Old Money–styled mobile application for curated event discovery,
 
 ```
 native-eventSphere/
-├── frontend/                   # Expo SDK 58 React Native app (JavaScript + Expo Router)
+├── frontend/                   # Expo SDK 58 React Native app (JSX + Expo Router)
 │   ├── app/
-│   │   ├── (auth)/             # welcome.js, login.js, register.js, forgot-password.js
-│   │   ├── (tabs)/             # index.js, explore.js, saved.js, tickets.js, profile.js
-│   │   ├── event/[id].js       # Full event detail, Maps integration, tier selection
-│   │   ├── booking/            # checkout.js, confirmation.js, ticket/[id].js
-│   │   ├── organizer/          # dashboard.js, create-event.js, manage-events.js, attendees.js
-│   │   ├── notifications.js
-│   │   ├── search.js
-│   │   ├── _layout.js          # Fonts, SafeArea, GestureHandler, Context Providers
-│   │   └── index.js            # Animated Forest Green & Gold Splash Screen
+│   │   ├── (auth)/             # welcome.jsx, login.jsx, register.jsx, forgot-password.jsx
+│   │   ├── (tabs)/             # index.jsx, explore.jsx, saved.jsx, tickets.jsx, profile.jsx
+│   │   ├── event/[id].jsx      # Full event detail, Maps integration, tier selection
+│   │   ├── booking/            # checkout.jsx, confirmation.jsx, ticket/[id].jsx
+│   │   ├── organizer/          # dashboard.jsx, create-event.jsx, manage-events.jsx, attendees.jsx
+│   │   ├── notifications.jsx
+│   │   ├── search.jsx
+│   │   ├── _layout.jsx         # Fonts, SafeArea, GestureHandler, Context Providers
+│   │   └── index.jsx           # Animated Forest Green & Gold Splash Screen
 │   ├── components/             # Reusable Old Money UI components
 │   ├── constants/              # Colors.js, Theme.js, Config.js
 │   ├── context/                # AuthContext, WishlistContext, BookingContext, NotificationContext
