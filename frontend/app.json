@@ -1,0 +1,83 @@
+{
+  "expo": {
+    "name": "EventSphere",
+    "slug": "eventsphere",
+    "scheme": "eventsphere",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#24352B",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.eventsphere.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "EventSphere uses the camera to scan QR event passes for verification.",
+        "NSLocationWhenInUseUsageDescription": "EventSphere uses your location to surface curated events nearby.",
+        "NSPhotoLibraryUsageDescription": "EventSphere accesses photos so you can update your avatar or upload event covers."
+      }
+    },
+    "android": {
+      "package": "com.eventsphere.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#24352B",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "POST_NOTIFICATIONS",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-font",
+      "expo-image",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#24352B",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow EventSphere to access your camera to scan QR tickets."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow EventSphere to discover curated events near you."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow EventSphere to access your photos for profile and event cover uploads."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#C5A46D"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
